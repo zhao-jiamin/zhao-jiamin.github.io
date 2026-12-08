@@ -9,10 +9,10 @@ description: Jiamin Zhao is an Accounting Ph.D. Candidate at IESE Business Schoo
   </figure>
   <div class="hero-message">
     <h1 class="visually-hidden">Jiamin Zhao</h1>
-    <p class="hero-role">Ph.D. Candidate in Accounting<br>IESE Business School</p>
-    <p class="hero-statement">I study how firms respond when stakeholders and emerging technologies reshape the flow and use of corporate information.</p>
-    <p class="hero-support">My research focuses on corporate disclosure, public activism, and the governance of digital information access.</p>
-    <p class="hero-links"><a href="assets/cv.pdf">CV</a><a href="mailto:JZhao@iese.edu">Email</a><a href="https://www.linkedin.com/in/jiamin-zhao-689607228/">LinkedIn</a></p>
+    <p class="hero-intro">Welcome! I am a Ph.D. Candidate in Accounting at <a href="https://www.iese.edu/">IESE Business School</a>.</p>
+    <p class="hero-intro">My research examines how stakeholder pressure and technological change shape the provision, access, and use of corporate information. I am particularly interested in the intersection of accounting, labor markets, and technology.</p>
+    <p class="hero-intro">For more information, please see my <a href="assets/cv.pdf">CV</a>.</p>
+    <p class="hero-links"><a href="mailto:JZhao@iese.edu">Email</a><a href="https://www.linkedin.com/in/jiamin-zhao-689607228/">LinkedIn</a></p>
   </div>
 </div>
 

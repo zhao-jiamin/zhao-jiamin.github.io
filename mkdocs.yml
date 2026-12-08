@@ -12,9 +12,7 @@ theme:
     scheme: default
     primary: white
     accent: red
-  font:
-    text: Inter
-    code: JetBrains Mono
+  font: false
 
 extra_css:
   - assets/stylesheets/extra.css
