@@ -9,13 +9,10 @@ description: Research by Jiamin Zhao on stakeholder pressure, corporate disclosu
   <p>Across these projects, I examine how stakeholders and technology shape what firms disclose, how corporate information is used, and how firms govern access to it.</p>
 </header>
 
-<section class="academic-section" aria-labelledby="working-papers">
-  <div class="section-heading">
-    <h2 id="working-papers">Working Papers</h2>
-  </div>
+<section class="academic-section" aria-labelledby="job-market-paper-heading">
+  <h2 id="job-market-paper-heading">Job Market Paper</h2>
 
   <article class="research-paper research-paper--featured" id="job-market-paper">
-    <p class="paper-kicker">Job Market Paper</p>
     <h3>Public Activism and Labor-Related Corporate Disclosure</h3>
     <p class="paper-authors">Single-authored</p>
     <p class="paper-status">Working paper <span aria-hidden="true">&middot;</span> October 2026 draft</p>
@@ -30,30 +27,35 @@ description: Research by Jiamin Zhao on stakeholder pressure, corporate disclosu
       <h4>Abstract</h4>
       <p>This paper examines whether public activism is relevant to corporate disclosure even when the underlying public activity is not directly targeted at the focal firm. Using non-firm-specific labor-related public activism in the same county as firms' headquarters, I find that greater local public activism is associated with less discussion of current labor-related operating conditions relative to talent-management information in subsequent earnings calls. Consistent with the potential informational relevance of public activism, the association is more pronounced when public activism has greater attention-generating potential and varies with the relevance and reach of surrounding audiences. The findings suggest that information about the current prominence of stakeholder concerns may be relevant to firms' disclosure choices, even without direct firm-specific activist pressure. More broadly, they highlight how the potential consequences of investor-facing disclosure may vary with issue prominence and the relevance of broader audiences.</p>
     </div>
-    <div class="paper-figures" aria-labelledby="job-market-figures">
-      <h4 id="job-market-figures">Selected Figures</h4>
-      <div class="paper-figures__grid">
-        <figure class="paper-figure">
-          <a class="paper-figure__image paper-figure__image--map" href="../assets/images/labor-activism-geography.png" target="_blank" rel="noopener" aria-label="View the full geographic comparison">
-            <img src="../assets/images/labor-activism-geography.png" alt="U.S. county map of annual labor-related public-activism events per 100,000 residents, 2017–2023, with darker blue indicating higher recorded rates" width="5810" height="2343" loading="lazy" decoding="async">
-          </a>
-          <figcaption><strong>Labor-related public activism.</strong> Annual events per 100,000 residents by U.S. county, 2017–2023. The linked full figure also shows 2020 vote share.</figcaption>
-        </figure>
-        <figure class="paper-figure">
-          <a class="paper-figure__image" href="../assets/images/labor-activism-topic-coefficients.png" target="_blank" rel="noopener" aria-label="View the full topic-coefficient chart">
-            <img src="../assets/images/labor-activism-topic-coefficients.png" alt="Bar chart of LaborPA coefficients across 75 earnings-call topics, marking HC Labor Operations as the most negative" width="732" height="365" loading="lazy" decoding="async">
-          </a>
-          <figcaption><strong>Topic-level associations.</strong> LaborPA coefficients across 75 earnings-call topics; HC Labor Operations has the most negative coefficient.</figcaption>
-        </figure>
+    <details class="paper-disclosure" id="job-market-figures">
+      <summary>Selected figures</summary>
+      <div class="paper-figures">
+        <div class="paper-figures__grid">
+          <figure class="paper-figure">
+            <a class="paper-figure__image paper-figure__image--map" href="../assets/images/labor-activism-geography.png" target="_blank" rel="noopener" aria-label="View the full geographic comparison">
+              <img src="../assets/images/labor-activism-geography.png" alt="U.S. county map of annual labor-related public-activism events per 100,000 residents, 2017–2023, with darker blue indicating higher recorded rates" width="5810" height="2343" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Labor-related public activism.</strong> Annual events per 100,000 residents by U.S. county, 2017–2023. The linked full figure also shows 2020 vote share.</figcaption>
+          </figure>
+          <figure class="paper-figure">
+            <a class="paper-figure__image" href="../assets/images/labor-activism-topic-coefficients.png" target="_blank" rel="noopener" aria-label="View the full topic-coefficient chart">
+              <img src="../assets/images/labor-activism-topic-coefficients.png" alt="Bar chart of LaborPA coefficients across 75 earnings-call topics, marking HC Labor Operations as the most negative" width="732" height="365" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Topic-level associations.</strong> LaborPA coefficients across 75 earnings-call topics; HC Labor Operations has the most negative coefficient.</figcaption>
+          </figure>
+        </div>
       </div>
-    </div>
+    </details>
     <div class="paper-context">
       <p><strong>Selected presentations</strong> EAA Doctoral Colloquium 2026; IESE Seminar 2026; BAFA Annual Conference 2026; JIAR Annual Conference 2026; University of Zurich DAR Workshop 2025.</p>
     </div>
   </article>
+</section>
+
+<section class="academic-section" aria-labelledby="working-papers">
+  <h2 id="working-papers">Working Papers</h2>
 
   <article class="research-paper" id="ngo-activism">
-    <p class="paper-kicker">Working paper</p>
     <h3>Corporate Responses to NGO Activism: Disclosure and Labor Demand</h3>
     <p class="paper-authors">With <a href="https://www.simondzxu.com/home">Simon Xu</a> (Stanford)</p>
     <p class="paper-status">Working paper <span aria-hidden="true">&middot;</span> October 2026 draft</p>
@@ -67,16 +69,18 @@ description: Research by Jiamin Zhao on stakeholder pressure, corporate disclosu
       <h4>Abstract</h4>
       <p>We examine how nongovernmental organization (NGO) activism relates to corporate disclosure and substantive responses. Using firm-specific NGO targeting events, earnings-call transcripts, and job-posting data in the United States from 2017 to 2023, we find that environmental targeting is associated with increased managerial disclosure about climate-transition topics relative to renewable-energy technologies. In contrast, environmental targeting is associated with lower subsequent demand for specialized green-technology workers, but not environmental compliance workers. These findings highlight how firms' near-term communication and subsequent demand for specialized technological labor can respond differently to NGO scrutiny.</p>
     </div>
-    <figure class="paper-figure ngo-table-figure" id="ngo-table-5">
-      <a class="paper-figure__image" href="../assets/images/ngo-table-5-panel-a.png" target="_blank" rel="noopener" aria-label="View Table 5 Panel A at full size">
-        <img src="../assets/images/ngo-table-5-panel-a.png" alt="Table 5 Panel A, environmental targeting: climate-transition minus renewable-technology disclosure is 0.0101 at t + 1 (p &lt; 0.01); coefficients for t - 1, t, and t + 2 are 0.0036, 0.0041, and 0.0067." width="1431" height="756" loading="lazy" decoding="async">
-      </a>
-      <figcaption><a href="../assets/ngo-activism-paper.pdf#page=42">Full Table 5 and notes (PDF, p. 41)</a></figcaption>
-    </figure>
+    <details class="paper-disclosure" id="ngo-table-5">
+      <summary>Table 5, Panel A</summary>
+      <figure class="paper-figure ngo-table-figure">
+        <a class="paper-figure__image" href="../assets/images/ngo-table-5-panel-a.png" target="_blank" rel="noopener" aria-label="View Table 5 Panel A at full size">
+          <img src="../assets/images/ngo-table-5-panel-a.png" alt="Table 5 Panel A, environmental targeting: climate-transition minus renewable-technology disclosure is 0.0101 at t + 1 (p &lt; 0.01); coefficients for t - 1, t, and t + 2 are 0.0036, 0.0041, and 0.0067." width="1431" height="756" loading="lazy" decoding="async">
+        </a>
+        <figcaption><a href="../assets/ngo-activism-paper.pdf#page=42">Full Table 5 and notes (PDF, p. 41)</a></figcaption>
+      </figure>
+    </details>
   </article>
 
   <article class="research-paper" id="automated-access">
-    <p class="paper-kicker">Working paper</p>
     <h3>How Firms Govern Automated Access to Corporate Information: Evidence from Robots.txt</h3>
     <p class="paper-authors">With <a href="https://www.iese.edu/phd-in-management/students/long-cheng/">Long Cheng</a> (IESE) and <a href="https://www.iese.edu/faculty-research/faculty/igor-kadach/">Igor Kadach</a> (IESE)</p>
     <p class="paper-status">Working paper <span aria-hidden="true">&middot;</span> December 2026 draft</p>
@@ -90,23 +94,25 @@ description: Research by Jiamin Zhao on stakeholder pressure, corporate disclosu
       <h4>Abstract</h4>
       <p>We examine how publicly traded firms regulate automated access to information on their corporate websites through robots.txt policies. Using historical records for 5,877 U.S. firms from 2001 to 2024, we document variation in access restrictions and the treatment of individual web crawlers. General restrictions are widespread, while crawler-specific restrictions are less common. We distinguish firms' customized policies from standardized templates developed by IT companies and examine how firms respond to large-scale automated data collection by AI startups. Together, these analyses position automated information access as a distinct dimension of voluntary disclosure beyond decisions about what information to publish.</p>
     </div>
-    <div class="paper-figures paper-figures--stacked" aria-labelledby="automated-access-figures">
-      <h4 id="automated-access-figures">Selected Figures</h4>
-      <div class="paper-figures__grid">
-        <figure class="paper-figure">
-          <a class="paper-figure__image" href="../assets/images/automated-access-figure-1.png" target="_blank" rel="noopener" aria-label="View Figure 1 at full size">
-            <img src="../assets/images/automated-access-figure-1.png" alt="Figure 1 line chart of quarterly archived robots.txt coverage for U.S. Compustat firms from 2001 to 2024" width="1431" height="747" loading="lazy" decoding="async">
-          </a>
-          <figcaption><strong>Figure 1. Historical coverage of corporate robots.txt files.</strong></figcaption>
-        </figure>
-        <figure class="paper-figure">
-          <a class="paper-figure__image" href="../assets/images/automated-access-figure-4.png" target="_blank" rel="noopener" aria-label="View Figure 4 at full size">
-            <img src="../assets/images/automated-access-figure-4.png" alt="Figure 4 bar chart of first observations of new user-agent identifiers by quarter in the archived sample" width="1431" height="630" loading="lazy" decoding="async">
-          </a>
-          <figcaption><strong>Figure 4. Newly observed user-agent types.</strong></figcaption>
-        </figure>
+    <details class="paper-disclosure" id="automated-access-figures">
+      <summary>Selected figures</summary>
+      <div class="paper-figures paper-figures--stacked">
+        <div class="paper-figures__grid">
+          <figure class="paper-figure">
+            <a class="paper-figure__image" href="../assets/images/automated-access-figure-1.png" target="_blank" rel="noopener" aria-label="View Figure 1 at full size">
+              <img src="../assets/images/automated-access-figure-1.png" alt="Figure 1 line chart of quarterly archived robots.txt coverage for U.S. Compustat firms from 2001 to 2024" width="1431" height="747" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Figure 1. Historical coverage of corporate robots.txt files.</strong></figcaption>
+          </figure>
+          <figure class="paper-figure">
+            <a class="paper-figure__image" href="../assets/images/automated-access-figure-4.png" target="_blank" rel="noopener" aria-label="View Figure 4 at full size">
+              <img src="../assets/images/automated-access-figure-4.png" alt="Figure 4 bar chart of first observations of new user-agent identifiers by quarter in the archived sample" width="1431" height="630" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Figure 4. Newly observed user-agent types.</strong></figcaption>
+          </figure>
+        </div>
       </div>
-    </div>
+    </details>
     <div class="paper-context"><p><strong>Presentation</strong> REAP Workshop.</p></div>
   </article>
 </section>

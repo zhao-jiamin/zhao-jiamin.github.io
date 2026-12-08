@@ -1,11 +1,11 @@
 ---
-title: Media
+title: Insights
 description: HEC Paris coverage of Jiamin Zhao's research presentation at the Business Schools for Climate Leadership PhD Academy.
 ---
 
 <header class="page-heading">
   <p class="eyebrow">Press and features</p>
-  <h1>Media Coverage</h1>
+  <h1>Insights</h1>
 </header>
 
 <section class="academic-section" aria-label="Media coverage">

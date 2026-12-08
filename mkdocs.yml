@@ -7,7 +7,6 @@ theme:
   name: material
   custom_dir: overrides
   language: en
-  logo: assets/iese-logo.png
   favicon: assets/images/monogram.svg
   palette:
     scheme: default
@@ -30,7 +29,7 @@ markdown_extensions:
   - attr_list
   - md_in_html
   - toc:
-      permalink: true
+      permalink: false
   - pymdownx.details
   - pymdownx.superfences
   - pymdownx.highlight:
@@ -45,5 +44,5 @@ nav:
   - Research: research.md
   - Publications: publications.md
   - Teaching: teaching.md
-  - Media: insights.md
+  - Insights: insights.md
   - CV: cv.md
