@@ -15,14 +15,13 @@
 }
 
 :root {
-  --site-bg: #d8e4dd;
-  --site-ink: #0d0f0f;
-  --site-body: #1c201d;
-  --site-muted: #4b5650;
-  --site-link: #245b43;
-  --site-link-hover: #174b36;
-  --site-green-stroke: #adbdb4;
-  --site-line: #adbdb4;
+  --site-bg: #f6f4ef;
+  --site-ink: #222222;
+  --site-body: #222222;
+  --site-muted: #5c5852;
+  --site-link: #205c40;
+  --site-link-hover: #17492f;
+  --site-line: #d6d1c8;
   --md-default-bg-color: var(--site-bg);
   --md-accent-fg-color: var(--site-link);
   --md-typeset-a-color: var(--site-link);
@@ -130,8 +129,8 @@ summary:focus-visible {
 }
 
 .institution-banner {
-  background: #000;
-  color: #fff;
+  background: #000000;
+  color: #ffffff;
 }
 
 .institution-banner__inner {
@@ -149,21 +148,21 @@ summary:focus-visible {
 }
 
 .institution-banner a {
-  color: #fff;
+  color: #ffffff;
   text-decoration: none;
 }
 
 .institution-banner a:hover {
-  color: #fff;
+  color: #ffffff;
   text-decoration: underline;
 }
 
 .institution-banner a:focus-visible {
-  outline-color: #fff;
+  outline-color: #ffffff;
 }
 
 .institution-banner__rule {
-  background: #176b45;
+  background: #205c40;
   height: 3px;
 }
 
@@ -597,7 +596,7 @@ summary:focus-visible {
   margin: 0;
   padding: 0 0 0 0.3rem;
   text-decoration: underline;
-  text-decoration-color: var(--site-green-stroke);
+  text-decoration-color: var(--site-line);
   text-underline-offset: 0.2em;
   width: fit-content;
 }
