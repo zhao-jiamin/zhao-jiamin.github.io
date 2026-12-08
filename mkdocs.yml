@@ -11,7 +11,7 @@ theme:
   palette:
     scheme: default
     primary: white
-    accent: red
+    accent: green
   font: false
 
 extra_css:
