@@ -1,8 +1,3 @@
----
-title: Home
-description: Jiamin Zhao is an Accounting Ph.D. Candidate at IESE Business School studying corporate disclosure, public activism, and the governance of digital information access.
----
-
 <div class="home-hero">
   <figure class="hero-portrait">
     <img src="assets/images/profile.jpg" alt="Portrait of Jiamin Zhao" width="800" height="1000" fetchpriority="high">

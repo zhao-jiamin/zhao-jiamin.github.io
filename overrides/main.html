@@ -2,6 +2,18 @@
 
 {% block extrahead %}
   {{ super() }}
+  <meta property="og:site_name" content="{{ config.site_name | e }}">
+  {% if page.is_homepage %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": {{ config.site_name | tojson }},
+      "alternateName": "Jiamin Zhao Academic Website",
+      "url": {{ config.site_url | tojson }}
+    }
+  </script>
+  {% endif %}
   {% if config.extra.google_site_verification %}
   <meta name="google-site-verification" content="{{ config.extra.google_site_verification | e }}">
   {% endif %}
