@@ -15,24 +15,26 @@
 }
 
 :root {
+  --site-bg: #d8e4dd;
   --site-ink: #0d0f0f;
   --site-body: #1c201d;
   --site-muted: #4b5650;
   --site-link: #245b43;
   --site-link-hover: #174b36;
-  --site-green-soft: #eaf1ed;
   --site-green-stroke: #adbdb4;
-  --site-line: #d8e4dd;
+  --site-line: #adbdb4;
+  --md-default-bg-color: var(--site-bg);
   --md-accent-fg-color: var(--site-link);
   --md-typeset-a-color: var(--site-link);
 }
 
 html {
+  background: var(--site-bg);
   scroll-behavior: smooth;
 }
 
 body {
-  background: #fff;
+  background: var(--site-bg);
   color: var(--site-body);
   font-family: "Freight Sans Pro", "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
 }
@@ -124,7 +126,7 @@ summary:focus-visible {
 }
 
 .site-header {
-  background: #fff;
+  background: var(--site-bg);
 }
 
 .institution-banner {
@@ -237,6 +239,7 @@ summary:focus-visible {
 }
 
 .site-footer {
+  background: var(--site-bg);
   border-top: 1px solid var(--site-line);
 }
 
@@ -768,7 +771,7 @@ summary:focus-visible {
   }
 
   .site-menu nav {
-    background: #fff;
+    background: var(--site-bg);
     border: 1px solid var(--site-line);
     display: flex;
     flex-direction: column;
@@ -785,7 +788,6 @@ summary:focus-visible {
 
   .site-menu a:hover,
   .site-menu a[aria-current="page"] {
-    background: var(--site-green-soft);
     color: var(--site-link);
     text-decoration: underline;
   }
