@@ -4,7 +4,7 @@
   </figure>
   <div class="hero-message">
     <h1 class="visually-hidden">Jiamin Zhao</h1>
-    <p class="hero-intro">Welcome! I am a Ph.D. Candidate in Accounting at <a href="https://www.iese.edu/">IESE Business School</a>, <a href="https://rankings.ft.com/rankings/3051/european-business-school-rankings-2026">ranked No.&nbsp;1 in Europe by the Financial Times (2026)</a>.</p>
+    <p class="hero-intro">Welcome! I am a Ph.D. Candidate in Accounting at <a href="https://www.iese.edu/">IESE Business School</a> (<a class="ranking-link" href="https://rankings.ft.com/rankings/3051/european-business-school-rankings-2026">#1 in the 2026 FT European Business School Ranking</a>).</p>
     <p class="hero-intro">My research examines how social, political, and technological forces shape the provision, access, and use of corporate information.</p>
     <div class="hero-focus">
       <p><strong>Research Interests:</strong> Political Economy, Information Economics, and Accounting.</p>
