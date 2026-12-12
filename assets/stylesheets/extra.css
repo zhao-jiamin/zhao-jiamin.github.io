@@ -303,6 +303,10 @@ summary:focus-visible {
   text-wrap: pretty;
 }
 
+.hero-intro .ranking-link {
+  font-weight: 400;
+}
+
 .md-typeset .hero-focus {
   font-size: 0.8rem;
   line-height: 1.45;
