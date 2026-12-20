@@ -56,26 +56,44 @@ description: Research by Jiamin Zhao on stakeholder pressure, corporate disclosu
   <h2 id="working-papers">Working Papers</h2>
 
   <article class="research-paper" id="ngo-activism">
-    <h3>Corporate Responses to NGO Activism: Disclosure and Labor Demand</h3>
+    <h3>Corporate Responses to NGO Activism: Labor Demand and Disclosure</h3>
     <p class="paper-authors">With <a href="https://www.simondzxu.com/home">Simon Xu</a> (Stanford)</p>
-    <p class="paper-status">Working paper <span aria-hidden="true">&middot;</span> October 2026 draft</p>
-    <p class="paper-question">How is environmental NGO targeting related to climate-transition disclosure and firms' demand for green-technology workers?</p>
-    <p class="paper-finding">Environmental targeting is associated with more managerial disclosure about climate-transition topics relative to renewable-energy technologies, and with lower subsequent demand for specialized green-technology workers but not environmental compliance workers.</p>
+    <p class="paper-status">Working paper <span aria-hidden="true">&middot;</span> December 2026 draft</p>
+    <p class="paper-question">How does sustained environmental NGO scrutiny relate to firms' resource allocation and corporate disclosure?</p>
+    <p class="paper-finding">Sustained environmental NGO targeting is associated with lower green-technology hiring relative to environmental-compliance hiring, particularly around repeated targeting. Lower prior green-technology hiring also predicts repeat targeting, consistent with endogenous target selection.</p>
     <div class="paper-links">
       <a href="../assets/ngo-activism-paper.pdf">Paper (PDF) <span aria-hidden="true">&rarr;</span></a>
       <a href="#ngo-abstract">Abstract <span aria-hidden="true">&rarr;</span></a>
     </div>
     <div class="paper-abstract" id="ngo-abstract">
       <h4>Abstract</h4>
-      <p>We examine how nongovernmental organization (NGO) activism relates to corporate disclosure and substantive responses. Using firm-specific NGO targeting events, earnings-call transcripts, and job-posting data in the United States from 2017 to 2023, we find that environmental targeting is associated with increased managerial disclosure about climate-transition topics relative to renewable-energy technologies. In contrast, environmental targeting is associated with lower subsequent demand for specialized green-technology workers, but not environmental compliance workers. These findings highlight how firms' near-term communication and subsequent demand for specialized technological labor can respond differently to NGO scrutiny.</p>
+      <p>We examine how firms adjust environmental labor demand and corporate disclosure under sustained NGO scrutiny. Using firm-specific NGO targeting records, job postings, and earnings-call transcripts, we find that environmental NGO targeting is associated with lower subsequent demand for green-technology human capital relative to environmental-compliance human capital. This pattern is more pronounced around repeated targeting. We also find that firms place greater relative emphasis on energy transition projects and infrastructure in earnings calls, while the share of discussion devoted to renewable-energy technologies declines. Additional analyses explore the roles of firms&rsquo; financial capacity, existing business activities, and dynamic target selection. Our findings highlight the importance of distinguishing among corporate activities when evaluating firms&rsquo; responses to private environmental governance.</p>
     </div>
-    <details class="paper-disclosure" id="ngo-table-5">
-      <summary>Table 5, Panel A</summary>
+    <details class="paper-disclosure" id="ngo-table-3">
+      <summary>Table 3, Panel B: Environmental NGO Targeting and Labor Demand</summary>
       <figure class="paper-figure ngo-table-figure">
-        <a class="paper-figure__image" href="../assets/images/ngo-table-5-panel-a.png" target="_blank" rel="noopener" aria-label="View Table 5 Panel A at full size">
-          <img src="../assets/images/ngo-table-5-panel-a.png" alt="Table 5 Panel A, environmental targeting: climate-transition minus renewable-technology disclosure is 0.0101 at t + 1 (p &lt; 0.01); coefficients for t - 1, t, and t + 2 are 0.0036, 0.0041, and 0.0067." width="1431" height="756" loading="lazy" decoding="async">
+        <a class="paper-figure__image" href="../assets/images/ngo-table-3-panel-b.png" target="_blank" rel="noopener" aria-label="View Table 3 Panel B at full size">
+          <img src="../assets/images/ngo-table-3-panel-b.png" alt="Table 3 Panel B, eight-quarter exposure: targeted quarters are associated with green-technology hiring of -0.028, environmental-compliance hiring of 0.016, and a technology-minus-compliance difference of -0.044." width="1180" height="773" loading="lazy" decoding="async">
         </a>
-        <figcaption><a href="../assets/ngo-activism-paper.pdf#page=42">Full Table 5 and notes (PDF, p. 41)</a></figcaption>
+        <figcaption><a href="../assets/ngo-activism-paper.pdf#page=40">Full Table 3 and notes (PDF page 40; paper p. 39)</a></figcaption>
+      </figure>
+    </details>
+    <details class="paper-disclosure" id="ngo-table-4">
+      <summary>Table 4, Panel A: Predictors of NGO Targeting</summary>
+      <figure class="paper-figure ngo-table-figure">
+        <a class="paper-figure__image" href="../assets/images/ngo-table-4-panel-a.png" target="_blank" rel="noopener" aria-label="View Table 4 Panel A at full size">
+          <img src="../assets/images/ngo-table-4-panel-a.png" alt="Table 4 Panel A: prior green-technology hiring has a coefficient of 0.095 for first targeting and -3.266 for repeat targeting, in percentage points per standard deviation." width="1180" height="662" loading="lazy" decoding="async">
+        </a>
+        <figcaption><a href="../assets/ngo-activism-paper.pdf#page=41">Full Table 4 and notes (PDF page 41; paper p. 40)</a></figcaption>
+      </figure>
+    </details>
+    <details class="paper-disclosure" id="ngo-table-10">
+      <summary>Table 10, Panel A: Environmental Disclosure Allocation</summary>
+      <figure class="paper-figure ngo-table-figure">
+        <a class="paper-figure__image" href="../assets/images/ngo-table-10-panel-a.png" target="_blank" rel="noopener" aria-label="View Table 10 Panel A at full size">
+          <img src="../assets/images/ngo-table-10-panel-a.png" alt="Table 10 Panel A: NGO targeting is associated with a climate-transition topic-share coefficient of 0.0086, a renewable-technology coefficient of -0.0016, and a difference of 0.0101 in the baseline specification." width="1180" height="568" loading="lazy" decoding="async">
+        </a>
+        <figcaption><a href="../assets/ngo-activism-paper.pdf#page=48">Full Table 10 and notes (PDF page 48; paper p. 47)</a></figcaption>
       </figure>
     </details>
   </article>

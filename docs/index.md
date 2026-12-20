@@ -43,9 +43,9 @@
 
   <article class="research-preview">
     <p class="research-preview__label">Working paper</p>
-    <h3><a href="research/#ngo-activism">Corporate Responses to NGO Activism: Disclosure and Labor Demand</a></h3>
-    <p class="research-preview__authors">With <a href="https://www.simondzxu.com/home">Simon Xu</a> (Stanford) <span aria-hidden="true">&middot;</span> October 2026 draft</p>
-    <p class="research-preview__summary">Environmental NGO targeting is associated with more managerial discussion of climate-transition topics relative to renewable-energy technologies, but lower subsequent demand for specialized green-technology workers.</p>
+    <h3><a href="research/#ngo-activism">Corporate Responses to NGO Activism: Labor Demand and Disclosure</a></h3>
+    <p class="research-preview__authors">With <a href="https://www.simondzxu.com/home">Simon Xu</a> (Stanford) <span aria-hidden="true">&middot;</span> December 2026 draft</p>
+    <p class="research-preview__summary">Sustained environmental NGO scrutiny is associated with lower green-technology hiring relative to compliance hiring; lower prior technology hiring predicts repeat targeting.</p>
     <div class="paper-links">
       <a href="assets/ngo-activism-paper.pdf">Paper (PDF) <span aria-hidden="true">&rarr;</span></a>
       <a href="research/#ngo-abstract">Abstract <span aria-hidden="true">&rarr;</span></a>

@@ -25,8 +25,12 @@ with GitHub Pages.
   to update the existing PDF links without changing the page content.
 - Replace the public NGO-activism paper at `docs/assets/ngo-activism-paper.pdf`
   to update its download link; revise the title and abstract in
-  `docs/research.md` if the paper's content changes. If Table 5 changes, also
-  replace its Panel A image at `docs/assets/images/ngo-table-5-panel-a.png`.
+  `docs/research.md` and the selected-research entry in `docs/index.md` if the
+  paper's content changes. The selected panels from Tables 3, 4, and 10 are
+  stored at `docs/assets/images/ngo-table-3-panel-b.png`,
+  `docs/assets/images/ngo-table-4-panel-a.png`, and
+  `docs/assets/images/ngo-table-10-panel-a.png`; update their captions and
+  PDF page links in `docs/research.md` when replacing them.
 - Replace the coauthored automated-access paper at
   `docs/assets/automated-access-paper.pdf`. Its Figure 1 and Figure 4 images
   are in `docs/assets/images/automated-access-figure-1.png` and
