@@ -32,7 +32,7 @@
   <article class="research-preview">
     <p class="research-preview__label">Job Market Paper <span aria-hidden="true">/</span> Working paper</p>
     <h3><a href="research/#job-market-paper">Public Activism and Labor-Related Corporate Disclosure</a></h3>
-    <p class="research-preview__authors">Single-authored <span aria-hidden="true">&middot;</span> October 2026 draft</p>
+    <p class="research-preview__authors">Single-authored <span aria-hidden="true">&middot;</span> December 2026 draft</p>
     <p class="research-preview__summary">Greater local labor-related public activism is associated with less discussion of current labor operating conditions relative to talent-management information in earnings calls.</p>
     <p class="research-preview__award"><strong>Award</strong> The Sue Hrasky Best PhD Paper Prize, BAFA, 2026.</p>
     <div class="paper-links">
